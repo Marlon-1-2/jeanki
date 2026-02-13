@@ -27,4 +27,21 @@ WebDriverWait(driver, 10).until(EC.presence_of_all_elements_located((By.XPATH, "
 boton_agregar = driver.find_element(By.XPATH, "//div[contains(text(), 'T-Shirt')]/../../..//button")
 boton_agregar.click()
 
+
+boton_agregar = driver.find_element(By.XPATH, "//div[contains(text(), 'Backpack')]/../../..//button")
+boton_agregar.click()
+
+
+boton_agregar = driver.find_element(By.XPATH, "//div[contains(text(), 'light')]/../../..//button")
+boton_agregar.click()
+
+
+boton_agregar = driver.find_element(By.XPATH, "//div[contains(text(), 'Fleece')]/../../..//button")
+boton_agregar.click()
+
+
+boton_login = driver.find_element(By.XPATH, "//*[@id='shopping_cart_container']")
+time.sleep(4)
+boton_login.click()
+
 time.sleep(10)
